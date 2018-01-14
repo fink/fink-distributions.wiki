@@ -1,3 +1,3 @@
 Welcome to the fink-distributions wiki!
 
-* Submitting new or updated packages
+fink-distributions hosts the .info/.patch files for all the packages in Fink
