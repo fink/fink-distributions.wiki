@@ -4,6 +4,9 @@ Currently (Jan 14, 2018), only core members have direct commit access to the fin
 
 All these commands are doable from the command line. They can also be done via a GUI app like [SourceTree](https://www.sourcetreeapp.com/) or [GitHub Desktop](https://desktop.github.com/). Most steps listed will below will be exampled for the CLI, but can be done in the GUI software.
 
+## Setup SourceTree
+In the `Preferences` menu, under "Git", make sure that the option "Use rebase instead of merge by default for tracked branches" is checked. This helps generate cleaner commit logs.
+
 ## Fork the fink-distributions repository and clone it to your local computer
 1. Fork `https://github.com/fink/fink-distributions/` to your GitHub account
 2. Clone your fork to your computer
