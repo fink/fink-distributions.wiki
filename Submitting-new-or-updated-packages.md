@@ -29,13 +29,14 @@ Keep branches specific to a topic, such as 'new version of libFOO', or 'add py37
 4. Repeat steps 2 and 3 as necessary
 5. If you wish to simplify the commit history, you can squash commits together into a single one.
  * In SourceTree, select the commit **before** the earliest one you want to squish. Right-click and select `Rebase children of XXXXXXXX interactively`. Don't forget to edit the commit message of the resulting squished commit.
+ * Do not edit/squash/modify commits once you've pushed them from your local checkout to the remote (on Github) fork. Editing a public commit history is difficult to deal with. 
 
 ## Create a pull request
 1. Push your branch to the remote copy (origin) of your clone. Remember that once you push to remote, it's a lot harder to undo things.
 2. In GitHub, create a pull request of your branch against fink/fink-distributions:master.
 3. The pull request will then be reviewed and merged if it's OK.
 4. If any changes need to be done, go back to your local copy of the fork, edit files and commit changes, and then push them. The new commits will automatically show up in the pull request.
-5. Once the pull request is accepted and merged, then you can delete the branch (both local and remote copies) from your fork (easiest done in Sourcetree by right-clicking on the branch name and selecting the Delete option. You will need to not have that branch checked out.
+5. Once the pull request is accepted and merged, then you can delete the branch (both local and remote copies) from your fork (easiest done in Sourcetree by right-clicking on the branch name and selecting the Delete option. You will need to not have that branch checked out).
 
 ## Keeping your fork up to date
 You'll need to keep your fork updated so that you can catch updates done by others.
